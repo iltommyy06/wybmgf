@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuore Cliccabile</title>
+  <style>
+    body {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #3e47d7;
+    }
+    .heart-button {
+      position: relative;
+      background: black;
+      color: white;
+      font-size: 2rem;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      clip-path: path("M50 15C35 -5 0 10 25 50L50 80L75 50C100 10 65 -5 50 15Z");
+      width: 300px;
+      height: 270px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-transform: uppercase;
+      text-decoration: none;
+      text-align: center;
+    }
+    .heart-button span {
+      position: relative;
+      z-index: 2;
+    }
+    .heart-button:hover {
+      background: #ff0000;
+      transition: 0.3s;
+    }
+  </style>
+</head>
+<body>
+  <a href="pagina2.html" class="heart-button"><span>CLICCAMI</span></a>
+</body>
+</html>
